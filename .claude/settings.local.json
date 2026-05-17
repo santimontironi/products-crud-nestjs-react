@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(docker volume *)",
+      "Bash(docker exec crud_productos_db *)",
+      "Bash(docker exec *)",
+      "Bash(npx prisma *)",
+      "PowerShell($env:DATABASE_URL)",
+      "PowerShell([System.Environment]::GetEnvironmentVariable\\(\"DATABASE_URL\", \"User\"\\); [System.Environment]::GetEnvironmentVariable\\(\"DATABASE_URL\", \"Machine\"\\))",
+      "Bash(node -e \"require\\('dotenv'\\).config\\(\\); console.log\\(process.env.DATABASE_URL\\)\")",
+      "Bash(node -e ' *)",
+      "PowerShell($tcp = New-Object System.Net.Sockets.TcpClient; try { $tcp.Connect\\('localhost', 5432\\); Write-Host \"Puerto 5432 ACCESIBLE\" } catch { Write-Host \"ERROR: $_\" } finally { $tcp.Close\\(\\) })",
+      "Bash(set \"RUST_LOG=debug\")",
+      "PowerShell($env:RUST_LOG = \"trace\"; cd \"C:\\\\Users\\\\Usuario\\\\Desktop\\\\Programacion\\\\PROYECTOS FULLSTACK\\\\crud-productos-nestjs-react\\\\backend\"; npx prisma db push 2>&1 | Select-Object -First 80)",
+      "PowerShell($env:DATABASE_URL = \"postgresql://santiDev:18337709@localhost:5432/crud_productos_nest?schema=public&sslmode=disable\"; cd \"C:\\\\Users\\\\Usuario\\\\Desktop\\\\Programacion\\\\PROYECTOS FULLSTACK\\\\crud-productos-nestjs-react\\\\backend\"; npx prisma db push 2>&1)",
+      "Bash(node *)",
+      "Bash(\"./node_modules/@prisma/engines/schema-engine-windows.exe\")",
+      "Bash(\"./node_modules/@prisma/engines/schema-engine-windows.exe\" --help)",
+      "Bash(\"./node_modules/@prisma/engines/schema-engine-windows.exe\" cli *)",
+      "Bash(\"./node_modules/@prisma/engines/schema-engine-windows.exe\" --datasource \"{\\\\\"url\\\\\":\\\\\"postgresql://santiDev:18337709@localhost:5432/crud_productos_nest?schema=public\\\\\"}\" cli can-connect-to-database)",
+      "PowerShell(Get-NetTCPConnection *)",
+      "PowerShell(Get-Process *)",
+      "Bash(docker compose *)",
+      "Bash(Remove-Item *)"
+    ]
+  }
+}
